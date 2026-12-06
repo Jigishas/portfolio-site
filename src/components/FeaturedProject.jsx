@@ -79,6 +79,18 @@ const FeaturedProject = ({ project, onSelect, flagship = false, reverse = false 
             reverse ? 'lg:order-2 lg:border-l' : 'lg:border-r'
           }`}
         >
+          {flagship && project.apps && (
+            <div className="mb-4 flex items-center justify-start gap-2 px-5 pt-5 sm:pt-8">
+              <img
+                src={project.apps[0].icon}
+                alt={`${project.title} user app icon`}
+                className="h-10 w-10 rounded-xl object-cover border border-white/10 bg-white/5"
+              />
+              <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-secondary">
+                {project.apps[0].name}
+              </span>
+            </div>
+          )}
           {project.architecture ? (
             <ArchitectureStack layers={project.architecture} reduceMotion={reduceMotion} />
           ) : (
