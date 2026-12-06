@@ -17,7 +17,7 @@ export const experience = [
   {
     id: 'plat-del',
     number: '01',
-    period: '2026 — November 30, 2026',
+    period: 'May 2026 — November 2026',
     organization: 'PLAT-DEL',
     role: 'Software Engineer · Product Manager',
     type: 'Production platform',

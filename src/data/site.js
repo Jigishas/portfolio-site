@@ -121,5 +121,6 @@ export const technologies = [
   { category: 'Databases', items: ['MySQL', 'PostgreSQL', 'MongoDB', 'Redis', 'SQL'] },
   { category: 'Data', items: ['Apache Airflow', 'ETL Pipelines', 'Data Modelling', 'Workflow Orchestration'] },
   { category: 'Infrastructure', items: ['Docker', 'Linux', 'Nginx', 'CI/CD', 'GitHub Actions'] },
+  { category: 'Mobile', items: ['Flutter'] },
 ];
 
