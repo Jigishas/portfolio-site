@@ -80,11 +80,11 @@ const FeaturedProject = ({ project, onSelect, flagship = false, reverse = false 
           }`}
         >
           {flagship && project.apps && (
-            <div className="relative w-full h-48 sm:h-64 lg:h-80 px-5 pt-5 sm:pt-8 overflow-hidden rounded-xl border border-white/10 bg-[#0a0a0f]/30">
+            <div className="relative w-full h-56 sm:h-80 lg:h-96 px-5 overflow-hidden rounded-b-xl border border-white/10 bg-[#0a0a0f]/30">
               <img
                 src={project.apps[0].icon}
                 alt={`${project.title} user app icon`}
-                className="absolute inset-0 h-full w-full object-cover object-top"
+                className="absolute inset-0 h-full w-full object-cover object-center"
               />
             </div>
           )}
