@@ -17,4 +17,5 @@ export const certificates = [
   { title: 'IBM Design \u2014 AI Fundamentals', issuer: 'IBM Skillsbuild', year: '2026', category: 'Data', file: 'IBMDesign AI fundamentals-30-uamnr8.pdf' },
   { title: 'IBM Design \u2014 ML Methods and Tools', issuer: 'IBM Skillsbuild', year: '2026', category: 'Data', file: 'IBMDesign ML methods and tools.pdf' },
   { title: 'Intro to Azure Basics', issuer: 'Simplilearn', year: '2025', category: 'Cloud', file: 'Simplilearn cert.intro to azure basics.pdf' },
+  { title: 'Introduction to AI and LLMs', issuer: 'Cyberiad Labs', year: '2026', category: 'AI', file: 'cyberiad-labs-introduction-to-ai-and-llms-joseph-gachuru.pdf' },
 ];
