@@ -225,14 +225,16 @@
   }
 
   .btn-primary {
-    color: hsl(var(--primary-foreground));
+    color: #ffffff;
     background-color: hsl(var(--primary));
+    border: 1px solid hsla(var(--primary) / 0.4);
     box-shadow: 0 16px 36px -20px rgba(122, 108, 255, 0.9);
   }
 
   .btn-primary:hover {
     transform: translateY(-2px);
     background-color: hsl(var(--primary) / 0.9);
+    border-color: hsla(var(--primary) / 0.8);
     box-shadow: 0 22px 44px -20px rgba(122, 108, 255, 1);
   }
 
