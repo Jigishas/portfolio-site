@@ -225,7 +225,7 @@
   }
 
   .btn-primary {
-    color: #ffffff;
+    color: #000000;
     background-color: hsl(var(--primary));
     border: 1px solid hsla(var(--primary) / 0.4);
     box-shadow: 0 16px 36px -20px rgba(122, 108, 255, 0.9);
