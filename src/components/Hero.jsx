@@ -78,14 +78,14 @@ const Hero = () => {
               View my work
               <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true" />
             </a>
-            <a href="#contact" className="btn btn-outline">
+            <a href="#contact" className="btn btn-primary">
               Get in touch
             </a>
             <a
               href={links.github}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn btn-ghost px-3"
+              className="btn btn-primary px-3"
             >
               <Github className="h-4 w-4" aria-hidden="true" />
               GitHub

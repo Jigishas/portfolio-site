@@ -116,7 +116,7 @@ const Navbar = () => {
               href={profile.resume}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn btn-outline hidden h-10 px-4 text-[13px] sm:inline-flex"
+              className="btn btn-primary hidden h-10 px-4 text-[13px] sm:inline-flex"
             >
               Resume
               <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -196,7 +196,7 @@ const Navbar = () => {
                   href={links.github}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="btn btn-outline flex-1"
+                  className="btn btn-primary flex-1"
                 >
                   GitHub
                 </a>

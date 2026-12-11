@@ -142,11 +142,11 @@ const About = () => {
 
         {/* Actions */}
         <div className="mt-8 flex flex-wrap items-center gap-3">
-          <a href={profile.resume} target="_blank" rel="noopener noreferrer" className="btn btn-outline">
+          <a href={profile.resume} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
             <Download className="h-4 w-4" aria-hidden="true" />
             Download resume
           </a>
-          <a href={links.credly} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
+          <a href={links.credly} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
             Certifications
             <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
           </a>

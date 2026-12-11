@@ -146,7 +146,7 @@ const CaseStudyDialog = ({ project, onClose }) => {
               href={project.github}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn btn-outline h-10 px-4 text-[13px]"
+              className="btn btn-primary h-10 px-4 text-[13px]"
             >
               <Github className="h-4 w-4" aria-hidden="true" />
               GitHub

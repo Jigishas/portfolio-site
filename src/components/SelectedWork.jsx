@@ -78,7 +78,7 @@ const SelectedWork = () => {
             href={links.github}
             target="_blank"
             rel="noopener noreferrer"
-            className="btn btn-outline shrink-0"
+            className="btn btn-primary shrink-0"
           >
             View GitHub
             <ArrowUpRight className="h-4 w-4" aria-hidden="true" />

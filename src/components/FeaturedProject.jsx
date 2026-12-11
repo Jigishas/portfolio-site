@@ -219,7 +219,7 @@ const FeaturedProject = ({ project, onSelect, flagship = false, reverse = false 
                 href={project.demo}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn btn-outline h-10 px-4 text-[13px]"
+                className="btn btn-primary h-10 px-4 text-[13px]"
               >
                 Live
                 <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
@@ -229,7 +229,7 @@ const FeaturedProject = ({ project, onSelect, flagship = false, reverse = false 
               href={project.github}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn btn-ghost h-10 px-3 text-[13px]"
+              className="btn btn-primary h-10 px-3 text-[13px]"
             >
               <Github className="h-4 w-4" aria-hidden="true" />
               GitHub

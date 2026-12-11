@@ -46,11 +46,11 @@ const ContactCTA = () => (
             aria-hidden="true"
           />
         </a>
-        <a href={links.github} target="_blank" rel="noopener noreferrer" className="btn btn-outline">
+        <a href={links.github} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
           <Github className="h-4 w-4" aria-hidden="true" />
           GitHub
         </a>
-        <a href={links.linkedin} target="_blank" rel="noopener noreferrer" className="btn btn-outline">
+        <a href={links.linkedin} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
           <Linkedin className="h-4 w-4" aria-hidden="true" />
           LinkedIn
         </a>
