@@ -3,6 +3,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { ExternalLink, FileText, Quote, Mail } from 'lucide-react';
 import SectionHeading from './SectionHeading';
+import SectionJourney from './SectionJourney';
 import { Button } from './ui/button';
 import { recommendations } from '@/data/recommendations';
 
@@ -131,6 +132,15 @@ const Recommendations = () => {
             <RecommendationCard key={rec.id} rec={rec} index={index} />
           ))}
         </div>
+
+        <SectionJourney
+          label="Continue from recommendations"
+          links={[
+            { href: '#about', label: 'About Joseph' },
+            { href: '#contact', label: 'Get in touch' },
+            { href: '#top', label: 'Back to the overview' },
+          ]}
+        />
       </div>
     </section>
   );

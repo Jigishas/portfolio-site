@@ -4,6 +4,7 @@ import { motion } from 'framer-motion';
 import SectionHeading from '../SectionHeading';
 import ExperienceCard from './ExperienceCard';
 import OrganizationMark from './OrganizationMark';
+import SectionJourney from '../SectionJourney';
 import { experience, education, experienceIntro } from '@/data/experience';
 
 /**
@@ -80,6 +81,15 @@ const ExperienceSection = () => {
             ))}
           </div>
         </div>
+
+        <SectionJourney
+          label="Continue from experience"
+          links={[
+            { href: '#engineering', label: 'Engineering focus' },
+            { href: '#stack', label: 'Technology stack' },
+            { href: '#certificates', label: 'Credentials' },
+          ]}
+        />
       </div>
     </section>
   );

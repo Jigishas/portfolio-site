@@ -25,6 +25,7 @@ import {
   DialogTitle,
   DialogDescription,
 } from './ui/dialog';
+import SectionJourney from './SectionJourney';
 
 /* ------------------------------------------------------------------ */
 /*  Category metadata                                                  */
@@ -476,6 +477,15 @@ const Certificates = () => {
             />
           ))}
         </div>
+
+        <SectionJourney
+          label="Continue from credentials"
+          links={[
+            { href: '#recommendations', label: 'Recommendations' },
+            { href: '#about', label: 'About Joseph' },
+            { href: '#contact', label: 'Get in touch' },
+          ]}
+        />
       </div>
 
       {/* Preview dialog */}

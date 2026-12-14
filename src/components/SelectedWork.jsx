@@ -4,6 +4,7 @@ import SectionHeading from './SectionHeading';
 import FeaturedProject from './FeaturedProject';
 import ProjectCard from './ProjectCard';
 import CaseStudyDialog from './CaseStudyDialog';
+import SectionJourney from './SectionJourney';
 import { projects } from './projects/projectsData';
 import { links } from '@/data/site';
 
@@ -84,6 +85,15 @@ const SelectedWork = () => {
             <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
           </a>
         </div>
+
+        <SectionJourney
+          label="Continue from selected work"
+          links={[
+            { href: '#experience', label: 'Experience' },
+            { href: '#engineering', label: 'Engineering' },
+            { href: '#certificates', label: 'Credentials' },
+          ]}
+        />
       </div>
 
       <CaseStudyDialog project={selected} onClose={() => setSelected(null)} />

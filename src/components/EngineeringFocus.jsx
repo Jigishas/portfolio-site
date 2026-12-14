@@ -3,6 +3,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Server, Boxes, Workflow, Gauge } from 'lucide-react';
 import SectionHeading from './SectionHeading';
+import SectionJourney from './SectionJourney';
 import { focusAreas } from '@/data/site';
 
 const icons = [Server, Boxes, Workflow, Gauge];
@@ -73,6 +74,15 @@ const EngineeringFocus = () => {
             );
           })}
         </motion.div>
+
+        <SectionJourney
+          label="Continue from engineering focus"
+          links={[
+            { href: '#process', label: 'My process' },
+            { href: '#stack', label: 'Technology stack' },
+            { href: '#certificates', label: 'Credentials' },
+          ]}
+        />
       </div>
     </section>
   );

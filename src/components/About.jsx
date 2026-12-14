@@ -3,6 +3,7 @@ import React from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
 import { MapPin, ArrowUpRight, Download } from 'lucide-react';
 import SectionHeading from './SectionHeading';
+import SectionJourney from './SectionJourney';
 import { profile, links } from '@/data/site';
 
 const focusRows = [
@@ -152,6 +153,16 @@ const About = () => {
           </a>
         </div>
       </div>
+    </div>
+    <div className="page-shell">
+      <SectionJourney
+        label="Continue from about"
+        links={[
+          { href: '#contact', label: 'Get in touch' },
+          { href: '#work', label: 'View selected work' },
+          { href: '#top', label: 'Back to overview' },
+        ]}
+      />
     </div>
   </section>
 )};

@@ -21,6 +21,15 @@ const item = {
 
 const stackStrip = ['Laravel', 'Node.js', 'Python', 'React', 'MySQL', 'Redis', 'Docker'];
 
+const exploreLinks = [
+  { href: '#work', label: 'Work' },
+  { href: '#experience', label: 'Experience' },
+  { href: '#engineering', label: 'Engineering' },
+  { href: '#certificates', label: 'Credentials' },
+  { href: '#recommendations', label: 'Recommendations' },
+  { href: '#about', label: 'About' },
+];
+
 const Hero = () => {
   const reduceMotion = useReducedMotion();
 
@@ -91,6 +100,25 @@ const Hero = () => {
               GitHub
             </a>
           </motion.div>
+
+          <motion.nav
+            variants={item}
+            aria-label="Explore portfolio"
+            className="mt-7 flex flex-wrap items-center gap-x-1 gap-y-2 border-t border-white/[0.07] pt-5"
+          >
+            <span className="mr-2 font-mono text-[10px] uppercase tracking-[0.2em] text-subtle-foreground">
+              Explore
+            </span>
+            {exploreLinks.map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                className="rounded-md px-2.5 py-1.5 text-[12px] font-medium text-muted-foreground transition-colors hover:bg-white/[0.04] hover:text-foreground"
+              >
+                {link.label}
+              </a>
+            ))}
+          </motion.nav>
 
           <motion.div
             variants={item}
