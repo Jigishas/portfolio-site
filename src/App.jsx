@@ -7,6 +7,7 @@ import SelectedWork from './components/SelectedWork';
 import ExperienceSection from './components/experience/ExperienceSection';
 import TechnologyGrid from './components/TechnologyGrid';
 import Certificates from './components/Certificates';
+import Recommendations from './components/Recommendations';
 import About from './components/About';
 import ContactCTA from './components/ContactCTA';
 import Footer from './components/Footer';
@@ -29,6 +30,7 @@ function App() {
         <ExperienceSection />
         <TechnologyGrid />
         <Certificates />
+        <Recommendations />
         <About />
         <ContactCTA />
       </main>
