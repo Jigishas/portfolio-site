@@ -25,7 +25,6 @@ import {
   DialogTitle,
   DialogDescription,
 } from './ui/dialog';
-import SectionJourney from './SectionJourney';
 
 /* ------------------------------------------------------------------ */
 /*  Category metadata                                                  */
@@ -382,7 +381,7 @@ const Certificates = () => {
     <section
       id="certificates"
       aria-labelledby="certificates-heading"
-      className="relative overflow-hidden py-16"
+      className="relative overflow-hidden py-12 sm:py-16"
     >
       {/* Background */}
       <div className="pointer-events-none absolute inset-0">
@@ -406,7 +405,7 @@ const Certificates = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="mx-auto max-w-3xl text-center mb-10"
+          className="mx-auto max-w-3xl text-center mb-8"
         >
           <p className="eyebrow justify-center">
             <span>Credentials</span>
@@ -477,15 +476,6 @@ const Certificates = () => {
             />
           ))}
         </div>
-
-        <SectionJourney
-          label="Continue from credentials"
-          links={[
-            { href: '#recommendations', label: 'Recommendations' },
-            { href: '#about', label: 'About Joseph' },
-            { href: '#contact', label: 'Get in touch' },
-          ]}
-        />
       </div>
 
       {/* Preview dialog */}

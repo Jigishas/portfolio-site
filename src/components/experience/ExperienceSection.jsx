@@ -4,7 +4,6 @@ import { motion } from 'framer-motion';
 import SectionHeading from '../SectionHeading';
 import ExperienceCard from './ExperienceCard';
 import OrganizationMark from './OrganizationMark';
-import SectionJourney from '../SectionJourney';
 import { experience, education, experienceIntro } from '@/data/experience';
 
 /**
@@ -22,7 +21,7 @@ const ExperienceSection = () => {
   };
 
   return (
-    <section id="experience" className="relative py-24 sm:py-32">
+    <section id="experience" className="relative py-16 sm:py-20">
       <div className="page-shell">
         <SectionHeading
           eyebrow={experienceIntro.eyebrow}
@@ -45,7 +44,7 @@ const ExperienceSection = () => {
           whileInView="visible"
           viewport={{ once: true, amount: 0.1 }}
           transition={{ staggerChildren: 0.08 }}
-          className="mt-12 space-y-4 lg:space-y-5"
+          className="mt-8 space-y-4 lg:space-y-5"
         >
           {experience.map((entry, i) => (
             <ExperienceCard
@@ -59,7 +58,7 @@ const ExperienceSection = () => {
         </motion.ol>
 
         {/* Education & training */}
-        <div className="mt-16 border-t border-white/[0.07] pt-8">
+        <div className="mt-10 border-t border-white/[0.07] pt-6">
           <p className="eyebrow">Education &amp; training</p>
           <div className="mt-6 grid gap-4 sm:grid-cols-2">
             {education.map((entry) => (
@@ -81,15 +80,6 @@ const ExperienceSection = () => {
             ))}
           </div>
         </div>
-
-        <SectionJourney
-          label="Continue from experience"
-          links={[
-            { href: '#engineering', label: 'Engineering focus' },
-            { href: '#stack', label: 'Technology stack' },
-            { href: '#certificates', label: 'Credentials' },
-          ]}
-        />
       </div>
     </section>
   );

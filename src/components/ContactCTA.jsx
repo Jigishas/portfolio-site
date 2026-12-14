@@ -12,7 +12,7 @@ const contactRows = [
 ];
 
 const ContactCTA = () => (
-  <section id="contact" className="relative isolate overflow-hidden border-t border-white/[0.06] py-24 sm:py-32">
+  <section id="contact" className="relative isolate overflow-hidden border-t border-white/[0.06] py-16 sm:py-20">
     <div className="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
       <div className="backdrop-grid absolute inset-0 opacity-70" />
       <div className="orb orb-a left-1/2 top-0 h-[420px] w-[420px] -translate-x-1/2 opacity-70" />
@@ -57,7 +57,7 @@ const ContactCTA = () => (
       </div>
 
       {/* Contact details */}
-      <div className="mx-auto mt-12 grid max-w-3xl gap-px overflow-hidden rounded-xl border border-white/[0.07] bg-white/[0.07] sm:grid-cols-3">
+      <div className="mx-auto mt-8 grid max-w-3xl gap-px overflow-hidden rounded-xl border border-white/[0.07] bg-white/[0.07] sm:grid-cols-3">
         {contactRows.map((row) => {
           const inner = (
             <>

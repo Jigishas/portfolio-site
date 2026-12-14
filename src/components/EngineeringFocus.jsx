@@ -3,7 +3,6 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Server, Boxes, Workflow, Gauge } from 'lucide-react';
 import SectionHeading from './SectionHeading';
-import SectionJourney from './SectionJourney';
 import { focusAreas } from '@/data/site';
 
 const icons = [Server, Boxes, Workflow, Gauge];
@@ -20,7 +19,7 @@ const card = {
 
 const EngineeringFocus = () => {
   return (
-    <section id="engineering" className="relative py-24 sm:py-32">
+    <section id="engineering" className="relative py-16 sm:py-20">
       <div className="page-shell">
         <SectionHeading
           eyebrow="Engineering focus"
@@ -33,7 +32,7 @@ const EngineeringFocus = () => {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, amount: 0.15 }}
-          className="mt-12 grid gap-4 sm:grid-cols-2 xl:gap-5"
+          className="mt-8 grid gap-4 sm:grid-cols-2 xl:gap-5"
         >
           {focusAreas.map((area, i) => {
             const Icon = icons[i];
@@ -75,14 +74,6 @@ const EngineeringFocus = () => {
           })}
         </motion.div>
 
-        <SectionJourney
-          label="Continue from engineering focus"
-          links={[
-            { href: '#process', label: 'My process' },
-            { href: '#stack', label: 'Technology stack' },
-            { href: '#certificates', label: 'Credentials' },
-          ]}
-        />
       </div>
     </section>
   );

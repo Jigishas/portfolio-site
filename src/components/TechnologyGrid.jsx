@@ -9,7 +9,7 @@ const TechnologyGrid = () => {
   const reduceMotion = useReducedMotion();
 
   return (
-    <section id="stack" className="relative border-y border-white/[0.06] bg-soft py-24 sm:py-32">
+    <section id="stack" className="relative border-y border-white/[0.06] bg-soft py-16 sm:py-20">
       <div className="page-shell">
         <SectionHeading
           eyebrow="Technologies"
@@ -25,7 +25,7 @@ const TechnologyGrid = () => {
           <div className="w-full h-full rounded-xl bg-gradient-to-br from-[rgba(139,124,255,0.1)] via-[rgba(34,211,238,0.08)] to-[rgba(139,124,255,0.1)]" />
         </motion.div>
 
-        <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
           {technologies.map((group, i) => {
             const staggerDelay = reduceMotion ? 0 : i * 0.06;
             return (

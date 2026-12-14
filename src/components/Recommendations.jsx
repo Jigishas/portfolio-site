@@ -3,7 +3,6 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { ExternalLink, FileText, Quote, Mail } from 'lucide-react';
 import SectionHeading from './SectionHeading';
-import SectionJourney from './SectionJourney';
 import { Button } from './ui/button';
 import { recommendations } from '@/data/recommendations';
 
@@ -81,7 +80,7 @@ const Recommendations = () => {
     <section
       id="recommendations"
       aria-labelledby="recommendations-heading"
-      className="relative overflow-hidden py-16"
+      className="relative overflow-hidden py-12 sm:py-16"
     >
       {/* Background */}
       <div className="pointer-events-none absolute inset-0">
@@ -104,7 +103,7 @@ const Recommendations = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="mx-auto max-w-3xl text-center mb-12"
+          className="mx-auto max-w-3xl text-center mb-8"
         >
           <p className="eyebrow justify-center">
             <span>Recommendations</span>
@@ -132,15 +131,6 @@ const Recommendations = () => {
             <RecommendationCard key={rec.id} rec={rec} index={index} />
           ))}
         </div>
-
-        <SectionJourney
-          label="Continue from recommendations"
-          links={[
-            { href: '#about', label: 'About Joseph' },
-            { href: '#contact', label: 'Get in touch' },
-            { href: '#top', label: 'Back to the overview' },
-          ]}
-        />
       </div>
     </section>
   );

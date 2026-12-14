@@ -3,7 +3,6 @@ import React from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
 import { MapPin, ArrowUpRight, Download } from 'lucide-react';
 import SectionHeading from './SectionHeading';
-import SectionJourney from './SectionJourney';
 import { profile, links } from '@/data/site';
 
 const focusRows = [
@@ -24,7 +23,7 @@ const focusRows = [
 const About = () => {
   const reduceMotion = useReducedMotion();
   return (
-    <section id="about" className="relative py-24 sm:py-32">
+    <section id="about" className="relative py-16 sm:py-20">
     <div className="page-shell grid gap-10 lg:grid-cols-12 lg:gap-14">
       {/* Portrait */}
       <motion.div
@@ -153,16 +152,6 @@ const About = () => {
           </a>
         </div>
       </div>
-    </div>
-    <div className="page-shell">
-      <SectionJourney
-        label="Continue from about"
-        links={[
-          { href: '#contact', label: 'Get in touch' },
-          { href: '#work', label: 'View selected work' },
-          { href: '#top', label: 'Back to overview' },
-        ]}
-      />
     </div>
   </section>
 )};

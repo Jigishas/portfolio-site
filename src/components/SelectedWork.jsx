@@ -4,7 +4,6 @@ import SectionHeading from './SectionHeading';
 import FeaturedProject from './FeaturedProject';
 import ProjectCard from './ProjectCard';
 import CaseStudyDialog from './CaseStudyDialog';
-import SectionJourney from './SectionJourney';
 import { projects } from './projects/projectsData';
 import { links } from '@/data/site';
 
@@ -16,7 +15,7 @@ const SelectedWork = () => {
   const [selected, setSelected] = useState(null);
 
   return (
-    <section id="work" className="relative py-24 sm:py-32">
+    <section id="work" className="relative py-16 sm:py-20">
       <div className="page-shell">
         <SectionHeading
           eyebrow="Selected work"
@@ -33,7 +32,7 @@ const SelectedWork = () => {
         </div>
 
         {/* Flagship */}
-        <div className="mt-14">
+        <div className="mt-8">
           <p className="eyebrow mb-5">Flagship case study</p>
           <FeaturedProject project={flagshipProject} flagship onSelect={setSelected} />
         </div>
@@ -44,7 +43,7 @@ const SelectedWork = () => {
         </div>
 
         {/* Remaining work */}
-        <div className="mt-20">
+        <div className="mt-10">
           <div className="flex flex-wrap items-end justify-between gap-4 border-t border-white/[0.07] pt-8">
             <div>
               <p className="eyebrow">More work</p>
@@ -66,7 +65,7 @@ const SelectedWork = () => {
         </div>
 
         {/* GitHub CTA */}
-        <div className="mt-14 flex flex-col items-start gap-5 rounded-2xl border border-white/[0.07] bg-soft px-6 py-7 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-8 flex flex-col items-start gap-5 rounded-2xl border border-white/[0.07] bg-soft px-6 py-6 sm:flex-row sm:items-center sm:justify-between">
           <div>
             <h3 className="text-lg font-semibold tracking-[-0.01em] text-foreground">
               More work lives on GitHub
@@ -85,15 +84,6 @@ const SelectedWork = () => {
             <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
           </a>
         </div>
-
-        <SectionJourney
-          label="Continue from selected work"
-          links={[
-            { href: '#experience', label: 'Experience' },
-            { href: '#engineering', label: 'Engineering' },
-            { href: '#certificates', label: 'Credentials' },
-          ]}
-        />
       </div>
 
       <CaseStudyDialog project={selected} onClose={() => setSelected(null)} />

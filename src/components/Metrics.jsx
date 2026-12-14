@@ -24,7 +24,7 @@ const Metrics = () => (
     whileInView={{ opacity: 1, y: 0 }}
     viewport={{ once: true, amount: 0.3 }}
     transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-    className="mt-14 grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-white/[0.07] bg-white/[0.07] lg:grid-cols-4"
+    className="mt-8 grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-white/[0.07] bg-white/[0.07] lg:grid-cols-4"
   >
     {metrics.map((metric) => (
       <div key={metric.label} className="bg-[#0b0b11] p-5 sm:p-6">

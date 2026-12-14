@@ -8,7 +8,7 @@ const EngineeringProcess = () => {
   const reduceMotion = useReducedMotion();
 
   return (
-    <section id="process" className="relative border-y border-white/[0.06] bg-soft py-24 sm:py-32">
+    <section id="process" className="relative border-y border-white/[0.06] bg-soft py-16 sm:py-20">
       <div className="page-shell">
         <SectionHeading
           eyebrow="From idea to production"
@@ -22,7 +22,7 @@ const EngineeringProcess = () => {
           whileInView="visible"
           viewport={{ once: true, amount: 0.2 }}
           transition={{ staggerChildren: 0.1 }}
-          className="mt-14 grid gap-px overflow-hidden rounded-xl border border-white/[0.07] bg-white/[0.07] sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6"
+          className="mt-8 grid gap-px overflow-hidden rounded-xl border border-white/[0.07] bg-white/[0.07] sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6"
         >
           {processSteps.map((step) => (
             <motion.li
@@ -51,7 +51,7 @@ const EngineeringProcess = () => {
         </motion.ol>
 
         {/* Operating principles */}
-        <div className="mt-14 rounded-xl border border-white/[0.07] bg-card/50 p-5 sm:p-7">
+        <div className="mt-8 rounded-xl border border-white/[0.07] bg-card/50 p-5 sm:p-7">
           <p className="eyebrow">Operating principles</p>
           <ul className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
             {engineeringPrinciples.map((principle, i) => (
